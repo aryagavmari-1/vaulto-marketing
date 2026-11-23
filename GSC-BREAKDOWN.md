@@ -7,46 +7,44 @@
 > portfolio average (ARY-2487).
 
 - **Property:** https://myvaulto.com/
-- **Window:** 2026-10-14 → 2026-11-13 (GSC lags ~3 days, so the window ends a few days back)
-- **As of:** 2026-11-16T15:51:31.601Z
+- **Window:** 2026-10-21 → 2026-11-20 (GSC lags ~3 days, so the window ends a few days back)
+- **As of:** 2026-11-23T18:15:02.710Z
 - **Showing:** top 20 by impressions
 
 ## Top pages by impressions
 
 | Page | Impr | Clicks | CTR | Avg pos |
 | --- | --: | --: | --: | --: |
-| /fr/features/ | 38 | 4 | 10.5% | 3.3 |
-| / | 33 | 1 | 3% | 12.2 |
-| /fr/ | 27 | 5 | 18.5% | 11 |
-| /features/ | 26 | 0 | 0% | 18.7 |
-| /ru/ | 26 | 0 | 0% | 3.5 |
-| /fr/security/ | 23 | 0 | 0% | 7.4 |
-| /ru/features/ | 13 | 0 | 0% | 7.3 |
-| /how-it-works/ | 10 | 0 | 0% | 6.2 |
-| /security/ | 10 | 0 | 0% | 14.8 |
-| /privacy/ | 7 | 0 | 0% | 12.6 |
-| /ja/faq/ | 5 | 0 | 0% | 7.6 |
-| /ja/features/ | 5 | 0 | 0% | 1.4 |
-| /ru/delete-account/ | 5 | 0 | 0% | 6 |
-| /fr/faq/ | 4 | 1 | 25% | 2.5 |
-| /ar/ | 4 | 0 | 0% | 13.5 |
-| /faq/ | 4 | 0 | 0% | 4 |
-| /pl/features/ | 4 | 0 | 0% | 2.3 |
-| /pt/features/ | 4 | 0 | 0% | 4.5 |
+| / | 38 | 1 | 2.6% | 7.7 |
+| /fr/features/ | 25 | 3 | 12% | 3.6 |
+| /features/ | 25 | 0 | 0% | 14.8 |
+| /ru/ | 24 | 0 | 0% | 3.7 |
+| /fr/ | 17 | 2 | 11.8% | 11.5 |
+| /fr/security/ | 13 | 0 | 0% | 7.7 |
+| /how-it-works/ | 11 | 0 | 0% | 5.8 |
+| /security/ | 11 | 0 | 0% | 13.8 |
+| /ru/features/ | 10 | 0 | 0% | 7.1 |
+| /ar/ | 5 | 0 | 0% | 11.4 |
+| /pl/features/ | 5 | 0 | 0% | 2.2 |
+| /pt/features/ | 5 | 0 | 0% | 3.8 |
+| /ja/faq/ | 4 | 0 | 0% | 7 |
+| /ja/features/ | 4 | 0 | 0% | 1.5 |
+| /privacy/ | 4 | 0 | 0% | 14.5 |
+| /ru/delete-account/ | 4 | 0 | 0% | 6.5 |
+| /ru/how-it-works/ | 4 | 0 | 0% | 6 |
+| /fr/faq/ | 3 | 1 | 33.3% | 3 |
 | /de/ | 3 | 0 | 0% | 4 |
-| /fr/planning/ | 3 | 0 | 0% | 6.7 |
+| /it/features/ | 3 | 0 | 0% | 2 |
 
 ## Top queries by impressions
 
 | Query | Impr | Clicks | CTR | Avg pos |
 | --- | --: | --: | --: | --: |
-| vaulto | 45 | 5 | 11.1% | 2.9 |
-| vaultofaeons | 3 | 0 | 0% | 8.7 |
-| vendtaculott | 3 | 0 | 0% | 84 |
+| vaulto | 33 | 3 | 9.1% | 3.1 |
+| vendtaculott | 2 | 0 | 0% | 83.5 |
 | wault | 2 | 0 | 0% | 90 |
 | avulto | 1 | 0 | 0% | 10 |
-| inheritance planner | 1 | 0 | 0% | 68 |
-| valutt | 1 | 0 | 0% | 96 |
+| vaultofaeons | 1 | 0 | 0% | 6 |
 | vaultu | 1 | 0 | 0% | 6 |
 | vertento® | 1 | 0 | 0% | 37 |
 
