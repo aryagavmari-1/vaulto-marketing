@@ -7,46 +7,45 @@
 > portfolio average (ARY-2487).
 
 - **Property:** https://myvaulto.com/
-- **Window:** 2026-10-21 → 2026-11-20 (GSC lags ~3 days, so the window ends a few days back)
-- **As of:** 2026-11-23T18:15:02.710Z
+- **Window:** 2026-10-28 → 2026-11-27 (GSC lags ~3 days, so the window ends a few days back)
+- **As of:** 2026-11-30T19:18:45.372Z
 - **Showing:** top 20 by impressions
 
 ## Top pages by impressions
 
 | Page | Impr | Clicks | CTR | Avg pos |
 | --- | --: | --: | --: | --: |
-| / | 38 | 1 | 2.6% | 7.7 |
-| /fr/features/ | 25 | 3 | 12% | 3.6 |
-| /features/ | 25 | 0 | 0% | 14.8 |
-| /ru/ | 24 | 0 | 0% | 3.7 |
-| /fr/ | 17 | 2 | 11.8% | 11.5 |
-| /fr/security/ | 13 | 0 | 0% | 7.7 |
-| /how-it-works/ | 11 | 0 | 0% | 5.8 |
+| / | 32 | 0 | 0% | 9.9 |
+| /ru/ | 27 | 0 | 0% | 3.6 |
+| /fr/ | 20 | 2 | 10% | 6.4 |
+| /features/ | 19 | 0 | 0% | 21.6 |
+| /fr/features/ | 17 | 1 | 5.9% | 3.8 |
+| /ru/features/ | 13 | 1 | 7.7% | 6.5 |
 | /security/ | 11 | 0 | 0% | 13.8 |
-| /ru/features/ | 10 | 0 | 0% | 7.1 |
-| /ar/ | 5 | 0 | 0% | 11.4 |
-| /pl/features/ | 5 | 0 | 0% | 2.2 |
-| /pt/features/ | 5 | 0 | 0% | 3.8 |
-| /ja/faq/ | 4 | 0 | 0% | 7 |
-| /ja/features/ | 4 | 0 | 0% | 1.5 |
+| /how-it-works/ | 8 | 0 | 0% | 7 |
+| /fr/security/ | 5 | 0 | 0% | 6.6 |
+| /it/features/ | 5 | 0 | 0% | 4.8 |
+| /ru/how-it-works/ | 5 | 0 | 0% | 6.6 |
+| /ar/ | 4 | 0 | 0% | 5.5 |
+| /de/ | 4 | 0 | 0% | 3.5 |
+| /pl/features/ | 4 | 0 | 0% | 2 |
 | /privacy/ | 4 | 0 | 0% | 14.5 |
+| /pt/features/ | 4 | 0 | 0% | 3.3 |
 | /ru/delete-account/ | 4 | 0 | 0% | 6.5 |
-| /ru/how-it-works/ | 4 | 0 | 0% | 6 |
-| /fr/faq/ | 3 | 1 | 33.3% | 3 |
-| /de/ | 3 | 0 | 0% | 4 |
-| /it/features/ | 3 | 0 | 0% | 2 |
+| /de/faq/ | 3 | 0 | 0% | 3 |
+| /ru/faq/ | 3 | 0 | 0% | 4.7 |
+| /fr/faq/ | 2 | 1 | 50% | 1.5 |
 
 ## Top queries by impressions
 
 | Query | Impr | Clicks | CTR | Avg pos |
 | --- | --: | --: | --: | --: |
-| vaulto | 33 | 3 | 9.1% | 3.1 |
-| vendtaculott | 2 | 0 | 0% | 83.5 |
-| wault | 2 | 0 | 0% | 90 |
+| vaulto | 34 | 2 | 5.9% | 3.9 |
+| valaut | 3 | 0 | 0% | 72 |
+| vaultu | 2 | 0 | 0% | 5 |
 | avulto | 1 | 0 | 0% | 10 |
-| vaultofaeons | 1 | 0 | 0% | 6 |
-| vaultu | 1 | 0 | 0% | 6 |
-| vertento® | 1 | 0 | 0% | 37 |
+| vaulte | 1 | 0 | 0% | 81 |
+| vendtaculott | 1 | 0 | 0% | 83 |
 
 ---
 
