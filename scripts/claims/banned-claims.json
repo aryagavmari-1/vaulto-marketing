@@ -1,8 +1,8 @@
 {
   "$comment": "GENERATED FILE — do not edit by hand. Produced by scripts/claims/sync-proof-table.mjs from the ARY-23 §0 proof table (the single source of truth for product claims). To retire a claim: update the §0 row and its claims-guard entry in ARY-23, then run `npm run claims:sync`.",
   "source": "ARY-23 #document-positioning-deck §0",
-  "sourceRevisionId": "9485b039-82a5-41d4-bf90-ac0bd3da8329",
-  "generatedAt": "2026-11-30T23:03:33.659Z",
+  "sourceRevisionId": "887a7ef8-0d6e-4e34-aef0-9a4f873a9924",
+  "generatedAt": "2026-12-01T09:25:58.682Z",
   "retiredClaimsInTable": [
     "C-002",
     "C-003",
@@ -10,6 +10,7 @@
     "C-007",
     "C-010",
     "C-012",
+    "C-013",
     "C-015",
     "C-018",
     "C-020",
@@ -453,12 +454,49 @@
       },
       "knownGap": "English-only like every rule here, but the price is the one claim family where that matters least — a numeral is locale-independent, so £49 / $39.99 / 3999 are caught in a translated file too. What an English regex still misses is a localized currency WORD or a store-rendered price pulled in at runtime. Verified zero-hit against origin/master @ c1423ab across all 307 scanned files in the seven SCAN_DIRS, so this rule carries NO copy-fix ordering dependency and could land ahead of any copy change. ⚠️ Zero here is NOT 'the price is not claimed anywhere': SCAN_ROOTS are marketing-only — see the Known limit paragraph above.",
       "controlsProvenance": "REACH FIXTURE (ARY-4245): pattern 5 ((report|price|pay|cost|checkout) followed by a bare 3999/4900 minor-unit amount) was matched by none of the ten original must-fire lines, which all use a rendered currency. The added line is a SYNTHETIC shape fixture; the minor-unit form is the one that leaks from env config (REPORT_PRICE_MINOR=3999), so it is the more likely accident, not the less."
+    },
+    {
+      "id": "unshipped-advisory-channel",
+      "claim": "C-013",
+      "label": "An advisory overview promised for a channel that is not shipped (or stated as a channel count)",
+      "patterns": [
+        "\\b(advisory|AI)\\b[^.\\u000a]{0,40}\\b(channels?|life.?events?|topics?)\\b[^.\\u000a]{0,20}\\b(1[0-9]|[4-9])\\b",
+        "\\b(1[0-9]|[4-9])\\b[^.\\u000a]{0,30}\\b(advisory channels?|life.?event (topics?|channels?))\\b",
+        "\\b(free |AI |advisory )*overview\\b[^.\\u000a]{0,40}\\b(for |of |on )?(divorce|separation|prenup|prenuptial|inheritance.tax|tax.efficien\\w*|cross.border|emigrat\\w*|retirement plan\\w*|asset.financing|financial overview)\\b",
+        "\\b(divorce|prenup|prenuptial|inheritance.tax|tax.efficien\\w*|cross.border|emigrat\\w*|retirement.plan|asset.financing)\\b[^.\\u000a]{0,40}\\b(channel|AI overview|free overview|advisory overview)\\b",
+        "\\b(divorce|prenup|prenuptial|inheritance.tax|tax.efficien\\w*|cross.border|emigrat\\w*|retirement.plan|asset.financing)([ -]\\w+){0,2}[ -]overview\\b"
+      ],
+      "guidance": "Only four advisory channels ship: will-planning, inheritance, family-business-succession, insurance (lib/advisory-channels/src/shipped.ts DEFAULT_SHIPPED_ADVISORY_CHANNEL_IDS; ADVISORY_CHANNELS_SHIPPED is unset in production). routes/advisory.ts:424 returns 404 for any other channel, so an overview promised for one of the nine unshipped channels is false, not merely early. Two distinct bans: (a) never state a CHANNEL COUNT at all -- the registry holds 13 and the shipped set holds 4, so any number is either wrong or will be; (b) never promise an overview FOR an unshipped topic. Writing ABOUT inheritance tax or divorce as a subject stays allowed -- what is banned is attaching a Vaulto AI overview to it. The gate is runtime, so re-read the live allowlist before widening.",
+      "instead": "a free AI overview for will planning, inheritance, family-business succession or insurance",
+      "controls": {
+        "mustFire": [
+          "one of 13 advisory channels built for specific life events",
+          "Get a free AI overview of what's at stake across 13 life-event topics",
+          "Vaulto includes a free AI overview for divorce and separation",
+          "Vaulto also includes a free AI overview for prenuptial and relationship agreements",
+          "Vaulto gives a free estimate of your likely inheritance-tax exposure and an advisory overview of legitimate ways to reduce it",
+          "Free AI tax-efficiency overview",
+          "Cross-border AI overview",
+          "an AI overview across 9 life-event channels"
+        ],
+        "mustStayGreen": [
+          "a free AI overview for will planning, inheritance, family-business succession or insurance",
+          "Vaulto's Will planning channel gives you a free overview of where the gaps are",
+          "Once the business is mapped, Vaulto can run it through a free AI succession overview",
+          "There's a free AI overview of will-planning and inheritance questions",
+          "inheritance tax rules vary widely by country and region",
+          "how to reduce inheritance tax legally"
+        ]
+      },
+      "knownGap": "English-only like every rule here, and the live over-claim this rule was written for reached all 16 locales through src/i18n/content/planning/*.json ('cross-border' in the advisory description, confirmed in every locale). An English regex catches the en file only. The count half is partly locale-robust because a numeral survives translation, but a translated channel NAME ('Scheidung', 'divorcio') does not match. Treat a green claims:check on this rule as covering en and nothing else.",
+      "controlsProvenance": "REACH FIXTURE (ARY-4675): the first five must-fire lines are VERBATIM live production copy, fetched with curl -L on 2026-12-01 from /blog/family-business-succession-planning, /blog/how-to-list-assets-for-divorce, /blog/what-to-include-in-a-prenup and /blog/inheritance-tax-planning (each page 200, positive control 'vault' 49-76 hits, 18-34KB, so not the suspended-service 503 body). The last two must-fire lines are the ARY-24 editorial-plan CTA cells that authorised them. The must-stay-green lines include the three SHIPPED-channel promises already live on the will-planning and succession posts, which the rule must not touch."
     }
   ],
   "notPatterned": [
     {
-      "reason": "A stale channel count (11 vs 13), not a retired phrase. No regex expresses 'the number is wrong'; this row is enforced by the deck's list of real channel names.",
-      "claim": "C-013"
+      "reason": "SUPERSEDED 2026-12-01 (ARY-4675) — C-013 is now an ENFORCED `rules` entry (id `unshipped-advisory-channel`), not a notPatterned one. The old reason said a regex cannot express 'the number is wrong' and deferred to the deck's list of real channel names. Both halves failed: the count claim went live as '13 advisory channels' on the succession post, and the names list was itself the licence that put divorce, prenup, inheritance-tax and cross-border overviews into production. The claim is NOT a bare number — it is 'Vaulto gives you an AI overview FOR <unshipped topic>', which is exactly the shape a regex catches. Kept here as provenance so a future walk does not re-create the notPatterned entry.",
+      "claim": "C-013",
+      "superseded": true
     },
     {
       "reason": "\"zero-knowledge\" and \"end-to-end encrypted\" appear legitimately and frequently as DENIALS in our honesty copy — /security says we deliberately do not claim them, in all 16 locales, and 15 blog posts repeat the disclaimer. A phrase-level regex would fire on the honest disclaimer far more often than on a real over-claim, which is the 'worse than nothing' failure mode this guard was built to avoid. Enforced by Brand & Trust review.",

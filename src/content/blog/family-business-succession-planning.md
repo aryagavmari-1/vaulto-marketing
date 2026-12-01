@@ -73,7 +73,7 @@ Vaulto handles this as a **capture session** rather than shared ownership of the
 
 ## See where the gaps are: the free succession overview
 
-Once the business is mapped, Vaulto can run it through a free AI succession overview — one of 13 advisory channels built for specific life events, this one called **Family-business succession**. It's general orientation, not advice: you get plain-English **estimate ranges** based on what you've recorded, a read on **where your protection has gaps** — an unclear shareholding, cover that hasn't been checked in years, a debt that isn't fully documented — and a sense of **the cost of leaving things as they are**. If you want to go further, the free overview also tells you what the full report would add.
+Once the business is mapped, Vaulto can run it through a free AI succession overview — the **Family-business succession** channel, one of Vaulto's advisory channels built for specific life events. It's general orientation, not advice: you get plain-English **estimate ranges** based on what you've recorded, a read on **where your protection has gaps** — an unclear shareholding, cover that hasn't been checked in years, a debt that isn't fully documented — and a sense of **the cost of leaving things as they are**. If you want to go further, the free overview also tells you what the full report would add.
 
 It's a starting point to bring *to* your solicitor or accountant, not a substitute for either of them.
 

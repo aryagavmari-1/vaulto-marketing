@@ -3,6 +3,7 @@ title: "Executor Checklist: What an Executor of a Will Actually Has to Do"
 description: "You've been named executor — here's the job in order, from registering the death to closing the estate accounts. A UK-first executor checklist, in plain English, with what you'll need at each step."
 pubDate: 2026-07-27
 draft: false
+# claims-allow: unshipped-advisory-channel — the phrase here is a hyperlink to our own ARTICLE at /blog/how-much-is-inheritance-tax/, not a Vaulto advisory channel. The inheritance-tax channel is unshipped per C-013 and this post promises no product overview for it.
 faqs:
   - question: "Do I always need probate?"
     answer: "Not always. Whether you need a grant of probate depends on what the estate holds and how it was owned. Small bank balances can often be released without one — each bank sets its own threshold — and assets held as joint tenants usually pass to the surviving owner outside the estate. Property held in the deceased's sole name, or a share held as tenants in common, almost always needs a grant before it can be sold or transferred. The practical route is to write to each institution, tell them the value they hold and ask whether they will release it without a grant, and apply for the grant if any of them requires it. GOV.UK sets out the official test for England and Wales; Scotland and Northern Ireland differ, and a probate practitioner can confirm your case."

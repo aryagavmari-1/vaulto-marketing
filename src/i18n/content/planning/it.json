@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Pianificazione",
-    "description": "Una panoramica gratuita di ciò che è in gioco — eredità, testamenti, aspetti transfrontalieri e altro — poi approfondisci al tuo ritmo. Indicazioni informative, mai un sostituto del tuo professionista."
+    "description": "Una panoramica gratuita di ciò che è in gioco — eredità, testamenti e altro — poi approfondisci al tuo ritmo. Indicazioni informative, mai un sostituto del tuo professionista."
   },
   "crumbs": {
     "home": "Home",
@@ -20,35 +20,13 @@
     {
       "title": "Eredità",
       "tagline": "Scopri cosa potrebbe comportare il passaggio dei beni per la tua famiglia — con calma e al tuo ritmo."
-    },
-    {
-      "title": "Quadro finanziario",
-      "tagline": "Una lettura chiara dell'insieme: cosa possiedi, cosa significa e cosa guardare dopo."
-    },
-    {
-      "title": "Transfrontaliero",
-      "tagline": "Beni o famiglia in più di un Paese? Comprendi gli aspetti da considerare."
-    },
-    {
-      "title": "Accordo prematrimoniale",
-      "tagline": "Rifletti su come proteggere ciò che conta per entrambi, con chiarezza e senza pressione."
-    },
-    {
-      "title": "Divorzio e separazione",
-      "tagline": "Un punto di partenza pratico e sereno per capire i beni quando le cose cambiano."
     }
   ],
   "areaCta": "Panoramica gratuita → Pianifica quando vuoi",
   "more": {
     "heading": "Altre aree che puoi esplorare"
   },
-  "moreAreas": [
-    "Imposta di successione",
-    "Successione dell'impresa familiare",
-    "Assicurazione",
-    "Efficienza fiscale",
-    "Finanziamento dei beni"
-  ],
+  "moreAreas": ["Successione dell'impresa familiare", "Assicurazione"],
   "cta": {
     "label": "Prova una panoramica gratuita"
   },

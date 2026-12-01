@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Planowanie",
-    "description": "Bezpłatny przegląd tego, o co toczy się gra — spadek, testamenty, sprawy transgraniczne i nie tylko — a potem możesz zagłębiać się dalej we własnym tempie. To wskazówki informacyjne, nigdy zamiennik dla Twojego specjalisty."
+    "description": "Bezpłatny przegląd tego, o co toczy się gra — spadek, testamenty i nie tylko — a potem możesz zagłębiać się dalej we własnym tempie. To wskazówki informacyjne, nigdy zamiennik dla Twojego specjalisty."
   },
   "crumbs": {
     "home": "Strona główna",
@@ -20,35 +20,13 @@
     {
       "title": "Spadek",
       "tagline": "Zobacz spokojnie i we własnym tempie, co przekazanie majątku może oznaczać dla Twojej rodziny."
-    },
-    {
-      "title": "Przegląd finansowy",
-      "tagline": "Jasny obraz całej Twojej sytuacji: co posiadasz, co to oznacza i czemu warto przyjrzeć się dalej."
-    },
-    {
-      "title": "Sprawy transgraniczne",
-      "tagline": "Masz majątek lub rodzinę w więcej niż jednym kraju? Zrozum kwestie, które się z tym wiążą."
-    },
-    {
-      "title": "Intercyza",
-      "tagline": "Spokojnie przemyśl, jak chronić to, co ważne dla każdego z Was — jasno i bez presji."
-    },
-    {
-      "title": "Rozwód i separacja",
-      "tagline": "Spokojny, praktyczny punkt wyjścia do zrozumienia majątku, gdy sytuacja się zmienia."
     }
   ],
   "areaCta": "Bezpłatny przegląd → Zaplanuj, kiedy będziesz gotów",
   "more": {
     "heading": "Więcej obszarów do odkrycia"
   },
-  "moreAreas": [
-    "Podatek od spadku",
-    "Sukcesja w firmie rodzinnej",
-    "Ubezpieczenia",
-    "Efektywność podatkowa",
-    "Finansowanie majątku"
-  ],
+  "moreAreas": ["Sukcesja w firmie rodzinnej", "Ubezpieczenia"],
   "cta": {
     "label": "Wypróbuj bezpłatny przegląd"
   },

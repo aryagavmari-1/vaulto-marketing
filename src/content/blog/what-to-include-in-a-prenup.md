@@ -116,7 +116,7 @@ Worth being precise about what that is: an export is **a file you hand over, not
 
 *Build your asset list privately in [Vaulto](/) — free to start.*
 
-Vaulto also includes a **free AI overview for prenuptial and relationship agreements**, which shows where your current protection has gaps, gives rough estimate ranges from what you tell it, and spells out what leaving it is likely to cost — a plain-English way to arrive at your first meeting with better questions. It's general information, not advice, and it doesn't replace a solicitor.
+Vaulto is also a practical way to do the listing part. Each of you can record what you own and owe in one private place, attach the documents that prove it, and **export a clean copy to bring to your first meeting** — so the conversation starts from an agreed picture rather than from memory. It doesn't draft the agreement or advise on what should be in it, and it doesn't replace a solicitor.
 
 ## Where the list lives afterwards
 
