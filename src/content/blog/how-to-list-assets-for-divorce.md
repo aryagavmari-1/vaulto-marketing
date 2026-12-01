@@ -84,7 +84,7 @@ That's the practical job a purpose-built vault does well. In **Vaulto**, you can
 
 *Build your asset list privately in [Vaulto](/) — free to start.*
 
-Before that meeting, it can also help to get oriented. Vaulto includes a **free AI overview for divorce and separation** that flags where your protection has gaps and gives rough estimate ranges — a plain-English starting point to take *to* your solicitor. It's general orientation, not advice, and never a substitute for a professional.
+Before that meeting, it helps to have the list itself in order. Vaulto gives you one private place to record every asset and liability, attach the paperwork behind each one, and then **export a clean copy — your records plus the original files — to hand to your solicitor**. It doesn't advise on the split or tell you what you're entitled to; it makes sure nothing is missing from the disclosure you arrive with.
 
 ### How Vaulto fits (and what it doesn't do)
 

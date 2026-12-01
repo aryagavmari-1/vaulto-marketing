@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Planejamento",
-    "description": "Um panorama gratuito do que está em jogo — heranças, testamentos, questões transfronteiriças e mais — e depois aprofunde no seu ritmo. Orientação informativa, nunca um substituto do seu profissional."
+    "description": "Um panorama gratuito do que está em jogo — heranças, testamentos e mais — e depois aprofunde no seu ritmo. Orientação informativa, nunca um substituto do seu profissional."
   },
   "crumbs": {
     "home": "Início",
@@ -20,35 +20,13 @@
     {
       "title": "Herança",
       "tagline": "Veja o que passar bens para a próxima geração pode significar para sua família — com calma e no seu ritmo."
-    },
-    {
-      "title": "Visão financeira geral",
-      "tagline": "Uma leitura clara da sua situação como um todo: o que você tem, o que isso significa e o que analisar em seguida."
-    },
-    {
-      "title": "Transfronteiriço",
-      "tagline": "Tem bens ou família em mais de um país? Entenda as questões a considerar que isso envolve."
-    },
-    {
-      "title": "Pacto antenupcial",
-      "tagline": "Reflita sobre como proteger o que importa para cada um, com clareza e sem pressão."
-    },
-    {
-      "title": "Divórcio e separação",
-      "tagline": "Um ponto de partida discreto e prático para entender os bens quando as coisas estão mudando."
     }
   ],
   "areaCta": "Panorama gratuito → Planeje quando estiver pronto",
   "more": {
     "heading": "Mais áreas que você pode explorar"
   },
-  "moreAreas": [
-    "Imposto sobre heranças",
-    "Sucessão de empresas familiares",
-    "Seguros",
-    "Eficiência fiscal",
-    "Financiamento de ativos"
-  ],
+  "moreAreas": ["Sucessão de empresas familiares", "Seguros"],
   "cta": {
     "label": "Experimente um panorama gratuito"
   },

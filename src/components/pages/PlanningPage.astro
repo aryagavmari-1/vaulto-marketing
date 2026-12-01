@@ -25,7 +25,12 @@ const crumbs = [
 // Advisory focus areas — channel names verified from shipped product (ARY-23 §0
 // / content.ts). Primary cards per ARY-404 §4.5; calm, no-urgency taglines.
 // `sensitive: true` gets softer styling — extra whitespace, zero celebration.
-const areaSensitive = [false, true, false, false, true, true];
+// ARY-4675: only the four SHIPPED advisory channels may be advertised here
+// (will-planning, inheritance, family-business-succession, insurance). The
+// prenup / divorce / cross-border / financial-overview cards promised an
+// overview the API 404s, so they are gone; this array is positional and must
+// stay the same length as `c.areas`.
+const areaSensitive = [false, true];
 ---
 <Base
   title={c.meta.title}

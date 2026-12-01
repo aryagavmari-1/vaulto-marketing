@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Planning",
-    "description": "Een gratis overzicht van wat er speelt — erfenissen, testamenten, grensoverschrijdende zaken en meer — en ga daarna in je eigen tempo verder de diepte in. Informatieve begeleiding, nooit een vervanging voor je professional."
+    "description": "Een gratis overzicht van wat er speelt — erfenissen, testamenten en meer — en ga daarna in je eigen tempo verder de diepte in. Informatieve begeleiding, nooit een vervanging voor je professional."
   },
   "crumbs": {
     "home": "Home",
@@ -20,35 +20,13 @@
     {
       "title": "Erfenis",
       "tagline": "Zie wat het doorgeven van bezittingen voor je gezin kan betekenen — rustig en in je eigen tempo."
-    },
-    {
-      "title": "Financieel overzicht",
-      "tagline": "Een helder beeld van het geheel: wat je bezit, wat het betekent en waar je daarna naar kunt kijken."
-    },
-    {
-      "title": "Grensoverschrijdend",
-      "tagline": "Bezittingen of familie in meer dan één land? Begrijp welke aandachtspunten daarbij komen kijken."
-    },
-    {
-      "title": "Huwelijkse voorwaarden",
-      "tagline": "Denk rustig na over hoe je beschermt wat voor ieder van jullie belangrijk is, met duidelijkheid en zonder druk."
-    },
-    {
-      "title": "Echtscheiding & scheiding",
-      "tagline": "Een rustig, praktisch beginpunt om bezittingen te begrijpen wanneer er dingen veranderen."
     }
   ],
   "areaCta": "Gratis overzicht → Plan wanneer jij eraan toe bent",
   "more": {
     "heading": "Meer onderwerpen die je kunt verkennen"
   },
-  "moreAreas": [
-    "Erfbelasting",
-    "Opvolging in het familiebedrijf",
-    "Verzekeringen",
-    "Fiscale efficiëntie",
-    "Financiering van bezittingen"
-  ],
+  "moreAreas": ["Opvolging in het familiebedrijf", "Verzekeringen"],
   "cta": {
     "label": "Probeer een gratis overzicht"
   },

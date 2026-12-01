@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Planung",
-    "description": "Ein kostenloser Überblick darüber, worum es geht — Erbschaften, Testamente, grenzüberschreitende Themen und mehr — und dann tiefer einsteigen, in deinem eigenen Tempo. Informative Orientierung, niemals ein Ersatz für deine Fachperson."
+    "description": "Ein kostenloser Überblick darüber, worum es geht — Erbschaften, Testamente und mehr — und dann tiefer einsteigen, in deinem eigenen Tempo. Informative Orientierung, niemals ein Ersatz für deine Fachperson."
   },
   "crumbs": {
     "home": "Startseite",
@@ -20,35 +20,13 @@
     {
       "title": "Erbschaft",
       "tagline": "Sieh, was die Weitergabe für deine Familie bedeuten könnte — ruhig und in deinem eigenen Tempo."
-    },
-    {
-      "title": "Finanzüberblick",
-      "tagline": "Ein klarer Blick auf das Gesamtbild: was du besitzt, was es bedeutet und was du dir als Nächstes ansehen solltest."
-    },
-    {
-      "title": "Grenzüberschreitend",
-      "tagline": "Vermögen oder Familie in mehr als einem Land? Verstehe, welche Aspekte damit verbunden sind."
-    },
-    {
-      "title": "Ehevertrag",
-      "tagline": "Denk in Ruhe darüber nach, wie ihr schützen könnt, was euch jeweils wichtig ist — mit Klarheit und ohne Druck."
-    },
-    {
-      "title": "Scheidung & Trennung",
-      "tagline": "Ein ruhiger, praktischer Ausgangspunkt, um Vermögenswerte zu verstehen, wenn sich Dinge verändern."
     }
   ],
   "areaCta": "Kostenloser Überblick → Plane, wenn du bereit bist",
   "more": {
     "heading": "Weitere Bereiche, die du erkunden kannst"
   },
-  "moreAreas": [
-    "Erbschaftsteuer",
-    "Nachfolge im Familienunternehmen",
-    "Versicherungen",
-    "Steuereffizienz",
-    "Vermögensfinanzierung"
-  ],
+  "moreAreas": ["Nachfolge im Familienunternehmen", "Versicherungen"],
   "cta": {
     "label": "Kostenlosen Überblick ausprobieren"
   },

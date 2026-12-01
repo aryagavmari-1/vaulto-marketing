@@ -11,7 +11,7 @@ faqs:
   - question: "How can you reduce inheritance tax?"
     answer: "Common, legitimate levers in the UK include using your tax-free thresholds in full, spousal and civil-partner transfers, annual and small-gift exemptions, gifts that fall outside the estate after seven years, charitable giving, and writing life cover in trust so the payout sits outside the estate. The right mix depends entirely on your situation and where you live, so confirm the current rules with a qualified professional."
   - question: "Does Vaulto give tax advice or file my taxes?"
-    answer: "No. Vaulto gives a free estimate of your likely inheritance-tax exposure and an advisory overview of legitimate ways to reduce it, with an optional paid upgrade to the full report if you want to go deeper. It does not file returns, give regulated tax advice, or guarantee any saving — it helps you understand your position and gather what you'd need before you speak to a professional."
+    answer: "No. Vaulto does not file returns, give regulated tax advice, or guarantee any saving. What it does is help you build the picture a professional will ask for first — what you own and owe, the paperwork behind each item, and a value you keep current — which you can export as a clean copy to take to a solicitor or accountant. Understanding your position is the part Vaulto helps with; the advice is theirs."
 ---
 
 **Inheritance tax planning** has a reputation for being complicated, expensive, and best left until later. Most of it isn't. The hardest part is usually the simplest: knowing what you actually own, what it's worth, and which bits of it the tax might touch. This guide covers the inheritance tax planning basics in plain terms — what to gather, how an estate is valued, and the honest first steps — so you can plan properly without pretending to be an expert.
@@ -54,7 +54,7 @@ Gather these six and you've turned a vague worry into something you can actually
 
 ---
 
-**Want the number without the spreadsheet?** Vaulto's *Inheritance taxes & cost reduction* advisory gives you a **free estimate** of your likely inheritance-tax exposure — built from your estate, your home, your gifts, and the rules where you live. [See your estimate in Vaulto](https://app.myvaulto.com). It's an overview to help you plan, not regulated advice or a filed return.
+**Want to stop guessing at the inputs?** The hard part of any inheritance-tax conversation is having the numbers to hand — the estate, the home, the gifts, who is owed what. Vaulto is where you record all of it once, keep each value current, and [export a clean copy](https://app.myvaulto.com) for whoever advises you. It organises your position; it doesn't calculate your tax or stand in for regulated advice.
 
 ---
 
@@ -98,7 +98,7 @@ Common, legitimate levers in the UK include using your tax-free thresholds in fu
 
 ### Does Vaulto give tax advice or file my taxes?
 
-No. Vaulto gives a free estimate of your likely inheritance-tax exposure and an advisory overview of legitimate ways to reduce it, with an optional paid upgrade to the full report if you want to go deeper. It does not file returns, give regulated tax advice, or guarantee any saving — it helps you understand your position and gather what you'd need before you speak to a professional.
+No. Vaulto does not file returns, give regulated tax advice, or guarantee any saving. What it does is help you build the picture a professional will ask for first — what you own and owe, the paperwork behind each item, and a value you keep current — which you can export as a clean copy to take to a solicitor or accountant. Understanding your position is the part Vaulto helps with; the advice is theirs.
 
 ---
 
