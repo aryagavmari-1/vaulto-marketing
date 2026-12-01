@@ -32,11 +32,11 @@
   "plans": {
     "eyebrow": "Plans",
     "heading": "Hazır olduğunda, sonrasını planla.",
-    "intro": "Kasan, sahip olduklarını gösterir. Plans ise bununla ilgili ne yapacağını düşünmene yardımcı olur — vasiyet veya mirastan sigortaya, evlilik sözleşmesine ya da birden fazla ülkedeki varlıklara kadar. Sana ne zaman uygunsa başla ve kendi hızında ilerle.",
+    "intro": "Kasan, sahip olduklarını gösterir. Plans ise bununla ilgili ne yapacağını düşünmene yardımcı olur — vasiyet veya mirastan sigortaya kadar. Sana ne zaman uygunsa başla ve kendi hızında ilerle.",
     "beats": [
       {
         "title": "Bir odak alanı seç.",
-        "body": "Aklındaki alanı seç — vasiyet ve miras, sigorta, evlilik sözleşmesi, sınır ötesi varlıklar ve daha fazlası. Her biri, doldurulacak uzun bir form değil, sakin ve yönlendirmeli bir alandır.",
+        "body": "Aklındaki alanı seç — vasiyet ve miras, sigorta ve daha fazlası. Her biri, doldurulacak uzun bir form değil, sakin ve yönlendirmeli bir alandır.",
         "detail": "Genellikle plan gerektiren anları kapsayan alanlar."
       },
       {
