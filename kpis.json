@@ -1,7 +1,7 @@
 {
   "$comment": "Machine-readable KPI surface for the marketing engine (ARY-403). The measurement sub-agent refreshes `latest`/`asOf` via scripts/pull-kpis.mjs by mapping pulled numbers onto kpis[].latest by `id`. The CMO owns the KPI list + targets (finalised in ARY-402, 2026-06-22). Targets are directional 90-day baselines for a DA~0 domain at $0 ads, pre-launch — recalibrate after 30 days of real GSC/Cloudflare data. Humans read KPIS.md.",
   "schemaVersion": 1,
-  "asOf": "2026-11-30T19:18:45.600Z",
+  "asOf": "2026-12-07T19:41:27.818Z",
   "northStar": "activated_vaults",
   "northStarProxy": "waitlist_signups",
   "source": {
@@ -16,7 +16,7 @@
       "stage": "awareness",
       "source": "search",
       "target": 8000,
-      "latest": 169,
+      "latest": 166,
       "unit": "impressions"
     },
     {
@@ -43,7 +43,7 @@
       "stage": "acquisition",
       "source": "search",
       "target": 25,
-      "latest": 7.8,
+      "latest": 7.5,
       "unit": "rank",
       "goal": "lower_is_better"
     },
@@ -53,7 +53,7 @@
       "stage": "activation",
       "source": "conversion",
       "target": 50,
-      "latest": 16,
+      "latest": 19,
       "unit": "signups"
     },
     {
@@ -62,7 +62,7 @@
       "stage": "activation",
       "source": "conversion",
       "target": 3,
-      "latest": 80,
+      "latest": 95,
       "unit": "percent"
     },
     {

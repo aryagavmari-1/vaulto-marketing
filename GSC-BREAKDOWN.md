@@ -7,45 +7,43 @@
 > portfolio average (ARY-2487).
 
 - **Property:** https://myvaulto.com/
-- **Window:** 2026-10-28 → 2026-11-27 (GSC lags ~3 days, so the window ends a few days back)
-- **As of:** 2026-11-30T19:18:45.372Z
+- **Window:** 2026-11-04 → 2026-12-04 (GSC lags ~3 days, so the window ends a few days back)
+- **As of:** 2026-12-07T19:41:27.531Z
 - **Showing:** top 20 by impressions
 
 ## Top pages by impressions
 
 | Page | Impr | Clicks | CTR | Avg pos |
 | --- | --: | --: | --: | --: |
-| / | 32 | 0 | 0% | 9.9 |
-| /ru/ | 27 | 0 | 0% | 3.6 |
-| /fr/ | 20 | 2 | 10% | 6.4 |
-| /features/ | 19 | 0 | 0% | 21.6 |
-| /fr/features/ | 17 | 1 | 5.9% | 3.8 |
-| /ru/features/ | 13 | 1 | 7.7% | 6.5 |
-| /security/ | 11 | 0 | 0% | 13.8 |
-| /how-it-works/ | 8 | 0 | 0% | 7 |
-| /fr/security/ | 5 | 0 | 0% | 6.6 |
-| /it/features/ | 5 | 0 | 0% | 4.8 |
-| /ru/how-it-works/ | 5 | 0 | 0% | 6.6 |
-| /ar/ | 4 | 0 | 0% | 5.5 |
-| /de/ | 4 | 0 | 0% | 3.5 |
-| /pl/features/ | 4 | 0 | 0% | 2 |
-| /privacy/ | 4 | 0 | 0% | 14.5 |
-| /pt/features/ | 4 | 0 | 0% | 3.3 |
-| /ru/delete-account/ | 4 | 0 | 0% | 6.5 |
-| /de/faq/ | 3 | 0 | 0% | 3 |
-| /ru/faq/ | 3 | 0 | 0% | 4.7 |
-| /fr/faq/ | 2 | 1 | 50% | 1.5 |
+| / | 26 | 0 | 0% | 9.8 |
+| /features/ | 23 | 1 | 4.3% | 17.9 |
+| /ru/ | 23 | 0 | 0% | 4.2 |
+| /fr/ | 19 | 1 | 5.3% | 3.4 |
+| /fr/features/ | 13 | 1 | 7.7% | 3.8 |
+| /ru/features/ | 10 | 1 | 10% | 6.4 |
+| /security/ | 10 | 0 | 0% | 13.7 |
+| /how-it-works/ | 8 | 0 | 0% | 3.5 |
+| /it/features/ | 6 | 0 | 0% | 5.2 |
+| /ar/ | 5 | 0 | 0% | 4.4 |
+| /tr/ | 4 | 0 | 0% | 5 |
+| /de/ | 3 | 0 | 0% | 2.3 |
+| /de/security/ | 3 | 0 | 0% | 9.7 |
+| /fr/planning/ | 3 | 0 | 0% | 6.7 |
+| /ja/ | 3 | 0 | 0% | 3.3 |
+| /nl/ | 3 | 0 | 0% | 7 |
+| /pt/ | 3 | 0 | 0% | 6.3 |
+| /pt/features/ | 3 | 0 | 0% | 4 |
+| /ru/how-it-works/ | 3 | 0 | 0% | 7.7 |
+| /sv/features/ | 3 | 0 | 0% | 3.3 |
 
 ## Top queries by impressions
 
 | Query | Impr | Clicks | CTR | Avg pos |
 | --- | --: | --: | --: | --: |
-| vaulto | 34 | 2 | 5.9% | 3.9 |
+| vaulto | 38 | 2 | 5.3% | 4.2 |
 | valaut | 3 | 0 | 0% | 72 |
-| vaultu | 2 | 0 | 0% | 5 |
-| avulto | 1 | 0 | 0% | 10 |
 | vaulte | 1 | 0 | 0% | 81 |
-| vendtaculott | 1 | 0 | 0% | 83 |
+| vaultu | 1 | 0 | 0% | 4 |
 
 ---
 
