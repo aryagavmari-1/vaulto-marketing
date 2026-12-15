@@ -1,82 +1,103 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-07T19:41:27.531Z",
+  "asOf": "2026-12-15T01:52:47.824Z",
   "siteUrl": "https://myvaulto.com/",
   "window": {
-    "startDate": "2026-11-04",
-    "endDate": "2026-12-04"
+    "startDate": "2026-11-12",
+    "endDate": "2026-12-12"
   },
   "topN": 20,
   "pages": [
     {
       "key": "https://myvaulto.com/",
-      "impressions": 26,
+      "impressions": 28,
       "clicks": 0,
       "ctr": 0,
-      "position": 9.8
+      "position": 7.1
     },
     {
       "key": "https://myvaulto.com/features/",
-      "impressions": 23,
+      "impressions": 27,
       "clicks": 1,
-      "ctr": 4.3,
-      "position": 17.9
-    },
-    {
-      "key": "https://myvaulto.com/ru/",
-      "impressions": 23,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 4.2
+      "ctr": 3.7,
+      "position": 19.2
     },
     {
       "key": "https://myvaulto.com/fr/",
+      "impressions": 24,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "key": "https://myvaulto.com/ru/",
       "impressions": 19,
-      "clicks": 1,
-      "ctr": 5.3,
-      "position": 3.4
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3.8
     },
     {
       "key": "https://myvaulto.com/fr/features/",
       "impressions": 13,
       "clicks": 1,
       "ctr": 7.7,
-      "position": 3.8
+      "position": 4
     },
     {
       "key": "https://myvaulto.com/ru/features/",
-      "impressions": 10,
+      "impressions": 9,
       "clicks": 1,
-      "ctr": 10,
-      "position": 6.4
-    },
-    {
-      "key": "https://myvaulto.com/security/",
-      "impressions": 10,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 13.7
-    },
-    {
-      "key": "https://myvaulto.com/how-it-works/",
-      "impressions": 8,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 3.5
-    },
-    {
-      "key": "https://myvaulto.com/it/features/",
-      "impressions": 6,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 5.2
+      "ctr": 11.1,
+      "position": 6.6
     },
     {
       "key": "https://myvaulto.com/ar/",
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4.7
+    },
+    {
+      "key": "https://myvaulto.com/it/features/",
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.7
+    },
+    {
+      "key": "https://myvaulto.com/de/",
       "impressions": 5,
       "clicks": 0,
       "ctr": 0,
-      "position": 4.4
+      "position": 5.4
+    },
+    {
+      "key": "https://myvaulto.com/ja/",
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "key": "https://myvaulto.com/nl/",
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "key": "https://myvaulto.com/how-it-works/",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "key": "https://myvaulto.com/security/",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9.3
     },
     {
       "key": "https://myvaulto.com/tr/",
@@ -84,13 +105,6 @@
       "clicks": 0,
       "ctr": 0,
       "position": 5
-    },
-    {
-      "key": "https://myvaulto.com/de/",
-      "impressions": 3,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 2.3
     },
     {
       "key": "https://myvaulto.com/de/security/",
@@ -107,18 +121,18 @@
       "position": 6.7
     },
     {
-      "key": "https://myvaulto.com/ja/",
+      "key": "https://myvaulto.com/it/",
       "impressions": 3,
       "clicks": 0,
       "ctr": 0,
-      "position": 3.3
+      "position": 5
     },
     {
-      "key": "https://myvaulto.com/nl/",
+      "key": "https://myvaulto.com/pl/faq/",
       "impressions": 3,
       "clicks": 0,
       "ctr": 0,
-      "position": 7
+      "position": 7.7
     },
     {
       "key": "https://myvaulto.com/pt/",
@@ -132,30 +146,16 @@
       "impressions": 3,
       "clicks": 0,
       "ctr": 0,
-      "position": 4
-    },
-    {
-      "key": "https://myvaulto.com/ru/how-it-works/",
-      "impressions": 3,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 7.7
-    },
-    {
-      "key": "https://myvaulto.com/sv/features/",
-      "impressions": 3,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 3.3
+      "position": 5
     }
   ],
   "queries": [
     {
       "key": "vaulto",
-      "impressions": 38,
+      "impressions": 42,
       "clicks": 2,
-      "ctr": 5.3,
-      "position": 4.2
+      "ctr": 4.8,
+      "position": 4.5
     },
     {
       "key": "valaut",
@@ -163,6 +163,13 @@
       "clicks": 0,
       "ctr": 0,
       "position": 72
+    },
+    {
+      "key": "a favor for vaulto",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10
     },
     {
       "key": "vaulte",
@@ -177,6 +184,13 @@
       "clicks": 0,
       "ctr": 0,
       "position": 4
+    },
+    {
+      "key": "voulat",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 100
     }
   ]
 }

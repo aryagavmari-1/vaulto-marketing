@@ -7,43 +7,45 @@
 > portfolio average (ARY-2487).
 
 - **Property:** https://myvaulto.com/
-- **Window:** 2026-11-04 → 2026-12-04 (GSC lags ~3 days, so the window ends a few days back)
-- **As of:** 2026-12-07T19:41:27.531Z
+- **Window:** 2026-11-12 → 2026-12-12 (GSC lags ~3 days, so the window ends a few days back)
+- **As of:** 2026-12-15T01:52:47.824Z
 - **Showing:** top 20 by impressions
 
 ## Top pages by impressions
 
 | Page | Impr | Clicks | CTR | Avg pos |
 | --- | --: | --: | --: | --: |
-| / | 26 | 0 | 0% | 9.8 |
-| /features/ | 23 | 1 | 4.3% | 17.9 |
-| /ru/ | 23 | 0 | 0% | 4.2 |
-| /fr/ | 19 | 1 | 5.3% | 3.4 |
-| /fr/features/ | 13 | 1 | 7.7% | 3.8 |
-| /ru/features/ | 10 | 1 | 10% | 6.4 |
-| /security/ | 10 | 0 | 0% | 13.7 |
-| /how-it-works/ | 8 | 0 | 0% | 3.5 |
-| /it/features/ | 6 | 0 | 0% | 5.2 |
-| /ar/ | 5 | 0 | 0% | 4.4 |
+| / | 28 | 0 | 0% | 7.1 |
+| /features/ | 27 | 1 | 3.7% | 19.2 |
+| /fr/ | 24 | 0 | 0% | 4 |
+| /ru/ | 19 | 0 | 0% | 3.8 |
+| /fr/features/ | 13 | 1 | 7.7% | 4 |
+| /ru/features/ | 9 | 1 | 11.1% | 6.6 |
+| /ar/ | 7 | 0 | 0% | 4.7 |
+| /it/features/ | 7 | 0 | 0% | 5.7 |
+| /de/ | 5 | 0 | 0% | 5.4 |
+| /ja/ | 5 | 0 | 0% | 4 |
+| /nl/ | 5 | 0 | 0% | 6 |
+| /how-it-works/ | 4 | 0 | 0% | 5 |
+| /security/ | 4 | 0 | 0% | 9.3 |
 | /tr/ | 4 | 0 | 0% | 5 |
-| /de/ | 3 | 0 | 0% | 2.3 |
 | /de/security/ | 3 | 0 | 0% | 9.7 |
 | /fr/planning/ | 3 | 0 | 0% | 6.7 |
-| /ja/ | 3 | 0 | 0% | 3.3 |
-| /nl/ | 3 | 0 | 0% | 7 |
+| /it/ | 3 | 0 | 0% | 5 |
+| /pl/faq/ | 3 | 0 | 0% | 7.7 |
 | /pt/ | 3 | 0 | 0% | 6.3 |
-| /pt/features/ | 3 | 0 | 0% | 4 |
-| /ru/how-it-works/ | 3 | 0 | 0% | 7.7 |
-| /sv/features/ | 3 | 0 | 0% | 3.3 |
+| /pt/features/ | 3 | 0 | 0% | 5 |
 
 ## Top queries by impressions
 
 | Query | Impr | Clicks | CTR | Avg pos |
 | --- | --: | --: | --: | --: |
-| vaulto | 38 | 2 | 5.3% | 4.2 |
+| vaulto | 42 | 2 | 4.8% | 4.5 |
 | valaut | 3 | 0 | 0% | 72 |
+| a favor for vaulto | 1 | 0 | 0% | 10 |
 | vaulte | 1 | 0 | 0% | 81 |
 | vaultu | 1 | 0 | 0% | 4 |
+| voulat | 1 | 0 | 0% | 100 |
 
 ---
 
