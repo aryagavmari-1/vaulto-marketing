@@ -7,44 +7,46 @@
 > portfolio average (ARY-2487).
 
 - **Property:** https://myvaulto.com/
-- **Window:** 2026-11-12 → 2026-12-12 (GSC lags ~3 days, so the window ends a few days back)
-- **As of:** 2026-12-15T01:52:47.824Z
+- **Window:** 2026-11-18 → 2026-12-18 (GSC lags ~3 days, so the window ends a few days back)
+- **As of:** 2026-12-21T15:29:59.490Z
 - **Showing:** top 20 by impressions
 
 ## Top pages by impressions
 
 | Page | Impr | Clicks | CTR | Avg pos |
 | --- | --: | --: | --: | --: |
-| / | 28 | 0 | 0% | 7.1 |
-| /features/ | 27 | 1 | 3.7% | 19.2 |
-| /fr/ | 24 | 0 | 0% | 4 |
-| /ru/ | 19 | 0 | 0% | 3.8 |
-| /fr/features/ | 13 | 1 | 7.7% | 4 |
-| /ru/features/ | 9 | 1 | 11.1% | 6.6 |
-| /ar/ | 7 | 0 | 0% | 4.7 |
-| /it/features/ | 7 | 0 | 0% | 5.7 |
-| /de/ | 5 | 0 | 0% | 5.4 |
-| /ja/ | 5 | 0 | 0% | 4 |
+| / | 43 | 0 | 0% | 6.4 |
+| /features/ | 32 | 1 | 3.1% | 17.4 |
+| /fr/ | 31 | 0 | 0% | 4.5 |
+| /ru/ | 16 | 0 | 0% | 3.8 |
+| /fr/features/ | 13 | 1 | 7.7% | 4.4 |
+| /faq/ | 13 | 0 | 0% | 5.7 |
+| /ru/features/ | 10 | 1 | 10% | 5 |
+| /ar/ | 9 | 0 | 0% | 5.7 |
+| /how-it-works/ | 9 | 0 | 0% | 6.9 |
+| /it/features/ | 8 | 0 | 0% | 5.1 |
+| /ja/ | 7 | 0 | 0% | 4.7 |
+| /security/ | 7 | 0 | 0% | 9.4 |
+| /de/ | 6 | 0 | 0% | 5.5 |
+| /pt/ | 6 | 0 | 0% | 3.7 |
 | /nl/ | 5 | 0 | 0% | 6 |
-| /how-it-works/ | 4 | 0 | 0% | 5 |
-| /security/ | 4 | 0 | 0% | 9.3 |
-| /tr/ | 4 | 0 | 0% | 5 |
+| /tr/ | 5 | 0 | 0% | 5.4 |
+| /pl/faq/ | 4 | 0 | 0% | 7.5 |
+| /ru/faq/ | 4 | 0 | 0% | 7.8 |
+| /ru/how-it-works/ | 4 | 0 | 0% | 5.8 |
 | /de/security/ | 3 | 0 | 0% | 9.7 |
-| /fr/planning/ | 3 | 0 | 0% | 6.7 |
-| /it/ | 3 | 0 | 0% | 5 |
-| /pl/faq/ | 3 | 0 | 0% | 7.7 |
-| /pt/ | 3 | 0 | 0% | 6.3 |
-| /pt/features/ | 3 | 0 | 0% | 5 |
 
 ## Top queries by impressions
 
 | Query | Impr | Clicks | CTR | Avg pos |
 | --- | --: | --: | --: | --: |
-| vaulto | 42 | 2 | 4.8% | 4.5 |
+| vaulto | 62 | 2 | 3.2% | 4.8 |
 | valaut | 3 | 0 | 0% | 72 |
+| vaultu | 2 | 0 | 0% | 5.5 |
 | a favor for vaulto | 1 | 0 | 0% | 10 |
+| how to inventory vaulting | 1 | 0 | 0% | 10 |
+| vaultau | 1 | 0 | 0% | 3 |
 | vaulte | 1 | 0 | 0% | 81 |
-| vaultu | 1 | 0 | 0% | 4 |
 | voulat | 1 | 0 | 0% | 100 |
 
 ---
