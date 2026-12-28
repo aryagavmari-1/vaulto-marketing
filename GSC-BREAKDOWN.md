@@ -7,46 +7,45 @@
 > portfolio average (ARY-2487).
 
 - **Property:** https://myvaulto.com/
-- **Window:** 2026-11-18 → 2026-12-18 (GSC lags ~3 days, so the window ends a few days back)
-- **As of:** 2026-12-21T15:29:59.490Z
+- **Window:** 2026-11-25 → 2026-12-25 (GSC lags ~3 days, so the window ends a few days back)
+- **As of:** 2026-12-28T16:45:43.830Z
 - **Showing:** top 20 by impressions
 
 ## Top pages by impressions
 
 | Page | Impr | Clicks | CTR | Avg pos |
 | --- | --: | --: | --: | --: |
-| / | 43 | 0 | 0% | 6.4 |
-| /features/ | 32 | 1 | 3.1% | 17.4 |
-| /fr/ | 31 | 0 | 0% | 4.5 |
-| /ru/ | 16 | 0 | 0% | 3.8 |
-| /fr/features/ | 13 | 1 | 7.7% | 4.4 |
-| /faq/ | 13 | 0 | 0% | 5.7 |
-| /ru/features/ | 10 | 1 | 10% | 5 |
-| /ar/ | 9 | 0 | 0% | 5.7 |
-| /how-it-works/ | 9 | 0 | 0% | 6.9 |
-| /it/features/ | 8 | 0 | 0% | 5.1 |
-| /ja/ | 7 | 0 | 0% | 4.7 |
-| /security/ | 7 | 0 | 0% | 9.4 |
-| /de/ | 6 | 0 | 0% | 5.5 |
-| /pt/ | 6 | 0 | 0% | 3.7 |
-| /nl/ | 5 | 0 | 0% | 6 |
-| /tr/ | 5 | 0 | 0% | 5.4 |
-| /pl/faq/ | 4 | 0 | 0% | 7.5 |
+| / | 56 | 0 | 0% | 7.4 |
+| /fr/ | 34 | 0 | 0% | 4.4 |
+| /features/ | 31 | 1 | 3.2% | 9.3 |
+| /faq/ | 29 | 0 | 0% | 6.5 |
+| /ar/ | 15 | 0 | 0% | 5.5 |
+| /how-it-works/ | 15 | 0 | 0% | 7.2 |
+| /ja/ | 15 | 0 | 0% | 4.8 |
+| /ru/ | 14 | 0 | 0% | 4.6 |
+| /fr/features/ | 12 | 1 | 8.3% | 4.6 |
+| /de/ | 9 | 0 | 0% | 5.7 |
+| /nl/ | 8 | 0 | 0% | 4.1 |
+| /pt/ | 8 | 0 | 0% | 4.5 |
+| /ru/features/ | 7 | 0 | 0% | 4.6 |
+| /es/ | 6 | 0 | 0% | 14.2 |
+| /security/ | 6 | 0 | 0% | 10.3 |
+| /de/faq/ | 5 | 0 | 0% | 5.4 |
+| /it/features/ | 5 | 0 | 0% | 5.2 |
 | /ru/faq/ | 4 | 0 | 0% | 7.8 |
-| /ru/how-it-works/ | 4 | 0 | 0% | 5.8 |
-| /de/security/ | 3 | 0 | 0% | 9.7 |
+| /tr/ | 4 | 0 | 0% | 5.8 |
+| /fr/planning/ | 3 | 0 | 0% | 8.3 |
 
 ## Top queries by impressions
 
 | Query | Impr | Clicks | CTR | Avg pos |
 | --- | --: | --: | --: | --: |
-| vaulto | 62 | 2 | 3.2% | 4.8 |
-| valaut | 3 | 0 | 0% | 72 |
-| vaultu | 2 | 0 | 0% | 5.5 |
-| a favor for vaulto | 1 | 0 | 0% | 10 |
+| vaulto | 87 | 1 | 1.1% | 5.1 |
+| a favour for vaulto | 3 | 0 | 0% | 9.7 |
+| vaultu | 3 | 0 | 0% | 8 |
+| a favor for vaulto | 2 | 0 | 0% | 9 |
 | how to inventory vaulting | 1 | 0 | 0% | 10 |
 | vaultau | 1 | 0 | 0% | 3 |
-| vaulte | 1 | 0 | 0% | 81 |
 | voulat | 1 | 0 | 0% | 100 |
 
 ---
