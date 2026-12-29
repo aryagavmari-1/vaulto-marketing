@@ -48,5 +48,9 @@ sell your data*. **NOT OK** until the code/audits support it: encryption-at-rest
 
 ## Deploy
 
-- **Cloudflare Pages**: build `npm run build`, output `dist`. `public/_headers` applies security headers.
-- **Vercel**: framework preset Astro, output `dist` (or use `vercel.json`).
+- **Render static site (live host)**: build `npm run build`, publish `dist`. Redirects and
+  security headers are **service-level rules set over the Render API**, not files in `dist` —
+  see [`PUBLISHING.md`](PUBLISHING.md#redirects-and-response-headers-not-in-this-repo). A
+  `public/_headers` / `public/_redirects` file is inert here (that is a Pages/Netlify
+  convention) and must not be re-added.
+- **Cloudflare Pages / Vercel** (not in use): build `npm run build`, output `dist`.
