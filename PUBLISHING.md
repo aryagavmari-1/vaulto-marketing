@@ -69,7 +69,13 @@ GET|PUT /v1/services/srv-d8sld4beo5us73elng8g/headers   # response headers
 ```
 
 Both `PUT`s **replace the whole list** — `GET` first, then send the full set.
-Both take effect immediately, without a deploy and despite `s-maxage=300`.
+Both take effect immediately, without a deploy and despite `s-maxage=300`, and
+both survive subsequent deploys (they are service state, not build output).
+
+⚠️ `GET` and `PUT` use **different shapes**. `GET` returns a paginated envelope,
+newest first — `[{"header":{…},"cursor":…}]` / `[{"route":{…},"cursor":…}]` —
+while `PUT` takes a **flat array** of the inner objects. Unwrap before you
+re-send, or a "read, append, write" round-trip silently posts the wrong shape.
 
 **Redirects in force** (`{"type":"redirect","source":…,"destination":…,"priority":N}`):
 
