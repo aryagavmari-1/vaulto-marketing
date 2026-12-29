@@ -37,7 +37,9 @@ writing content.
    - `draft` (bool — `true` hides it), `placeholder` (bool — marks template stubs)
 3. **Preview locally:** `npm run dev`, then `npm run build` to confirm it's valid.
 4. **Publish:** set `draft: false`, commit, push to `master`. The deploy workflow
-   (`.github/workflows/deploy.yml`) builds and ships to Cloudflare Pages.
+   (`.github/workflows/deploy.yml`) validates the build then triggers a deploy of
+   the **Render static site** (Cloudflare sits in front of it as CDN + analytics,
+   but the host is Render, not Cloudflare Pages).
 
 ## What's automatic (no sub-agent action needed)
 
@@ -47,16 +49,29 @@ writing content.
 - `hreflang` alternates + localized `sitemap-index.xml` (regenerated each build)
 - Privacy-friendly analytics + on-site event tracking
 
-## Redirects (not in this repo)
+## Redirects and response headers (not in this repo)
 
-The live host is a **Render static site** (`vaulto-marketing`) behind Cloudflare,
-and redirects for it live as **Render static-site routes** — set on the service,
-not in the repo and not in a `render.yaml` (there is none here, by design).
-A `public/_redirects` file would be inert: `public/_headers` already is. Measured
-2026-12-29 — live responses carry none of its five headers, and the service's
-header/route lists both read empty over the Render API.
+The live host is a **Render static site** (`vaulto-marketing`,
+`srv-d8sld4beo5us73elng8g`) behind Cloudflare, and both its redirects and its
+response headers live as **Render service-level rules** — set on the service, not
+in the repo and not in a `render.yaml` (there is none here, by design). Render
+reads neither `_redirects` nor `_headers` from the build output, so a
+`public/_headers` file is inert; the one we shipped was a Cloudflare-Pages
+leftover and was deleted in ARY-4815 (an inert file that looks like config is
+worse than no file). **This section is the only record — the rules are invisible
+to git.**
 
-Rules in force:
+Set them with the Render API (key in `~/.config/vaulto/render-api.env`):
+
+```
+GET|PUT /v1/services/srv-d8sld4beo5us73elng8g/routes    # redirects
+GET|PUT /v1/services/srv-d8sld4beo5us73elng8g/headers   # response headers
+```
+
+Both `PUT`s **replace the whole list** — `GET` first, then send the full set.
+Both take effect immediately, without a deploy and despite `s-maxage=300`.
+
+**Redirects in force** (`{"type":"redirect","source":…,"destination":…,"priority":N}`):
 
 | From | To | Code | Why |
 | --- | --- | --- | --- |
@@ -64,7 +79,27 @@ Rules in force:
 
 Renaming a live blog slug means updating `src/i18n/blog-slugs.json` + the file +
 its `slug:` frontmatter **and** adding a row here with the matching Render route,
-or the old URL starts serving a 404 out of Google's index.
+or the old URL starts serving a 404 out of Google's index. Add **two** route
+rules per rename — the bare path *and* `<path>/*` — or the no-trailing-slash
+form misses.
+
+**Headers in force** (`{"path":"/*","name":…,"value":…}`, installed 2026-12-29, ARY-4815):
+
+| Path | Header | Value |
+| --- | --- | --- |
+| `/*` | `X-Content-Type-Options` | `nosniff` |
+| `/*` | `X-Frame-Options` | `DENY` |
+| `/*` | `Referrer-Policy` | `strict-origin-when-cross-origin` |
+| `/*` | `Permissions-Policy` | `geolocation=(), microphone=(), camera=()` |
+| `/*` | `Strict-Transport-Security` | `max-age=31536000; includeSubDomains` |
+
+Header rules apply to **matched, served assets only** — a 404 response carries
+none of them (just the host's own `nosniff`). Verify with a cache-buster, since
+Cloudflare will otherwise serve a `HIT` with the old header set:
+
+```
+curl -sI "https://myvaulto.com/pt/terms/?cb=$RANDOM"
+```
 
 ## Social posting
 
@@ -119,6 +154,6 @@ than fixing the one line — the synonym is the bug, not the sentence.
 
 ## Cost
 
-$0: Cloudflare Pages (free static hosting + CI), Cloudflare Web Analytics (free),
+$0: Render static site (free static hosting + CI), Cloudflare Web Analytics (free),
 Google Search Console (free). The only paid items, if ever wanted, are flagged as
 CEO/board asks in ARY-403 — nothing here blocks on them.
