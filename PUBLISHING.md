@@ -47,6 +47,25 @@ writing content.
 - `hreflang` alternates + localized `sitemap-index.xml` (regenerated each build)
 - Privacy-friendly analytics + on-site event tracking
 
+## Redirects (not in this repo)
+
+The live host is a **Render static site** (`vaulto-marketing`) behind Cloudflare,
+and redirects for it live as **Render static-site routes** — set on the service,
+not in the repo and not in a `render.yaml` (there is none here, by design).
+A `public/_redirects` file would be inert: `public/_headers` already is. Measured
+2026-12-29 — live responses carry none of its five headers, and the service's
+header/route lists both read empty over the Render API.
+
+Rules in force:
+
+| From | To | Code | Why |
+| --- | --- | --- | --- |
+| `/pt/blog/checklist-digital-planeamento-sucessorio/` | `/pt/blog/checklist-digital-planejamento-sucessorio/` | 301 | pt-BR slug fix, old URL was indexed (ARY-4813) |
+
+Renaming a live blog slug means updating `src/i18n/blog-slugs.json` + the file +
+its `slug:` frontmatter **and** adding a row here with the matching Render route,
+or the old URL starts serving a 404 out of Google's index.
+
 ## Social posting
 
 The repeatable path: the social sub-agent drafts from the same article, a

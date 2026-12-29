@@ -143,10 +143,10 @@ const TU_FORMS = [
  * rule above.
  */
 const ALLOW = [
-  // Blog article slugs are live URLs. `planeamento` survives inside this one
-  // slug because renaming it would break an indexed URL and needs a redirect;
-  // tracked as the ARY-4507 follow-up. Prose must still say "planejamento".
-  'checklist-digital-planeamento-sucessorio',
+  // Empty on purpose (ARY-4813). The one exception that used to live here was
+  // the blog slug `checklist-digital-planeamento-sucessorio`, held because
+  // renaming an indexed URL needed a redirect; the slug was renamed to
+  // `planejamento` and the old path 301s, so nothing is excused any more.
 ];
 
 const walk = (dir, out = []) => {

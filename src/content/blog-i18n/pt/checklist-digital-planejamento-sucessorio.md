@@ -4,7 +4,7 @@ description: "Um checklist digital de planejamento sucessório em linguagem simp
 pubDate: 2026-06-22
 ref: "digital-estate-planning-checklist"
 locale: "pt"
-slug: "checklist-digital-planeamento-sucessorio"
+slug: "checklist-digital-planejamento-sucessorio"
 ---
 O planejamento sucessório tem fama de ser sombrio, complicado e fácil de adiar. Não precisa ser nada disso.
 
