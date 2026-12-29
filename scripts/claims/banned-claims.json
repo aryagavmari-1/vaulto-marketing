@@ -285,7 +285,7 @@
         ],
         "mustStayGreen": [
           "Your data is yours — export a complete, machine-readable copy of your records (JSON, CSV, or PDF) at any time. No lock-in. You can also export a ZIP archive that includes your original uploaded photos and scans alongside the structured record.",
-          "(You can also export a ZIP archive that includes your original uploaded photos and scans alongside the structured record.) This supports your right to data portability under GDPR.",
+          "(You can also export a ZIP archive that includes your original uploaded photos and scans alongside the structured record.) This supports your right to data portability under data-protection laws such as Brazil's LGPD (art. 18, V) and the UK GDPR (art. 20), which let you take your data with you.",
           "A focused set of tools that do real work today. Here's what's shipped — no roadmap promises, no \"coming soon\" bait.",
           "Beyond individual records, you can also download a full archive as a ZIP file, and this is the part worth being specific about: it includes not just your typed data, but the original photos and scans you've uploaded."
         ]
