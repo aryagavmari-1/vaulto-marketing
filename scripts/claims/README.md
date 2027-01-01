@@ -106,6 +106,8 @@ control.
 > | `guard:tier:test` | `check-tier-claims.test.mjs` | the tier guard itself |
 > | `guard:trustband` | `check-trust-band.mjs` | the C-002 trust-band bullet + `/security` clause, 16 locales (ARY-1516) |
 > | `guard:trustband:test` | `check-trust-band.test.mjs` | the trust-band gate itself |
+> | `claims:sync` | `claims/sync-proof-table.mjs` | regenerates `banned-claims.json` from ARY-23 |
+> | `claims:verify` | `claims/sync-proof-table.mjs --check` | that the committed `banned-claims.json` IS the generated one (ARY-4847) |
 >
 > `claims:check`, `check:claims` and `test:claims` still work as aliases for one
 > release. Prefer the `guard:*` names — and note the alias set is why the controls
@@ -131,6 +133,7 @@ hand-maintained second list — that is precisely what drifted the first time.
 
 ```
 npm run claims:sync     # regenerates from ARY-23, needs PAPERCLIP_API_* (any agent run)
+npm run claims:verify   # asserts committed == generated, writes nothing (same creds)
 ```
 
 ⚠️ **`banned-claims.json` is generated — never hand-edit it.** Rules *and* their
@@ -155,6 +158,63 @@ forget to guard it. Every retired row must be either
 
 - a `rules` entry — a regex the build enforces, or
 - a `notPatterned` entry — an explicit, written reason a regex can't express it.
+
+### Committed vs generated (`claims:verify`, ARY-4847)
+
+The "GENERATED FILE — do not edit by hand" header above was, for a long time, the
+only thing enforcing it. `claims:verify` is the check:
+
+```
+npm run claims:verify   # generate in memory, compare to the committed file, write nothing
+```
+
+It exits non-zero when `banned-claims.json` is not what the generator would
+produce, naming the differing paths (`rules[8] "bulk-export-roadmap".controls.mustStayGreen[1]`)
+rather than dumping both files. `sourceRevisionId` and `generatedAt` are excluded
+— those two legitimately move on every deck edit, and comparing them would make
+the check fire on unrelated §1+ edits and be switched off within a week.
+
+**Why this exists.** `guard:claims:test` cannot catch a hand-edit, because a
+hand-edited fixture is both the assertion and the thing being asserted: commit
+`1c24644` (ARY-4810, PR #62) edited `bulk-export-roadmap.controls.mustStayGreen[1]`
+to match new site copy instead of regenerating from the deck, stayed green for
+two months, and surfaced only in the ARY-4836 quarterly walk — as a confusing
+unrelated revert inside someone else's provenance commit (repaired by ARY-4843 /
+ARY-4844).
+
+**Where it runs — and where it does not.**
+
+| context | runs? | why |
+|---|---|---|
+| an agent / local run (`npm run claims:verify`) | **yes** | `PAPERCLIP_API_*` is present, so the deck is readable |
+| a claims sweep or the quarterly proof-table walk | **yes — run it** | this is the catch point the check was built for |
+| GitHub Actions (`deploy.yml`) | **no** | the job has no Paperclip credentials |
+| Render's build (`prebuild`) | **no** | same, plus see below |
+| `npm run build` / `prebuild` | **no — deliberately** | see below |
+
+The generator reads ARY-23 live over the Paperclip API, so there is no credential
+path in CI and one was not invented for this. It is an **agent/local gate**.
+
+It is also kept out of `prebuild` on purpose, and not only because of
+credentials: the committed file tracks a *deck revision*, so between any §0.1 edit
+and the next `claims:sync` the check is legitimately red. That window is not
+hypothetical — ARY-23 went from rev 48 to rev 50 within five minutes of the
+ARY-4843 regen landing at `6ec0aa4`, which would have turned `master` red the same
+morning and blocked every unrelated copy deploy until someone regenerated. Drift
+is a thing to fix, not a thing to stop the site shipping.
+
+So a green `prebuild` is **not** evidence the guard matches its source. Only
+`claims:verify` is.
+
+⚠️ **Exit code 3 means "not run", never "passed".** With no deck access the
+script exits `3` without verifying anything. Anything that wraps this check must
+treat `3` as a skip and say so out loud — a silent skip reads as coverage, which
+is the same failure this whole directory exists to prevent.
+
+`CLAIMS_DECK_FILE` works in `--check` mode too, which is how you verify against a
+specific deck revision (fetch the body from
+`GET /api/issues/{ARY-23}/documents/positioning-deck/revisions` — the list
+includes each revision's `body`) instead of whatever is live right now.
 
 ### Retiring a claim
 

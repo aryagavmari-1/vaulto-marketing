@@ -16,6 +16,7 @@
     "guard:vaultnoun": "node scripts/check-vault-noun.mjs",
     "guard:vaultnoun:test": "node scripts/check-vault-noun.test.mjs",
     "claims:sync": "node scripts/claims/sync-proof-table.mjs",
+    "claims:verify": "node scripts/claims/sync-proof-table.mjs --check",
     "prebuild": "node scripts/claims/rules.test.mjs && node scripts/check-trust-band.test.mjs && node scripts/check-vault-noun.test.mjs && node scripts/check-claims.mjs && node scripts/check-tier-claims.mjs && node scripts/check-trust-band.mjs && node scripts/check-locale-register.mjs && node scripts/check-i18n-coverage.mjs && node scripts/ary1480-brand-noun-count.mjs && node scripts/check-vault-noun.mjs && node scripts/build-og.mjs",
     "build": "astro build",
     "preview": "astro preview",

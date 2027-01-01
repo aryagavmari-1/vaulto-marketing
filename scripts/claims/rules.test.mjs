@@ -59,6 +59,14 @@ for (const rule of rules) {
 
 console.log(`\nclaims rule controls — ${checked} assertions over ${rules.length} rules`)
 
+// These controls prove the regexes behave; they cannot prove the file they read
+// is the file the generator would produce. A hand-edited `mustStayGreen` fixture
+// passes here by construction — it is both the assertion and the thing asserted
+// (`1c24644`, ARY-4810). `claims:verify` is the check for that, and it needs the
+// live ARY-23 deck, so it deliberately does NOT run here: `prebuild` runs this
+// file in GitHub Actions and on Render, neither of which can reach the API.
+console.log('  (committed-vs-generated is NOT checked here — run `npm run claims:verify`)')
+
 if (uncovered.length) {
   // Not a failure: the rules seeded with the guard predate this harness. New
   // rules should carry controls, which is why they are named rather than
