@@ -1,8 +1,8 @@
 {
   "$comment": "GENERATED FILE — do not edit by hand. Produced by scripts/claims/sync-proof-table.mjs from the ARY-23 §0 proof table (the single source of truth for product claims). To retire a claim: update the §0 row and its claims-guard entry in ARY-23, then run `npm run claims:sync`.",
   "source": "ARY-23 #document-positioning-deck §0",
-  "sourceRevisionId": "21371639-e80a-4301-8ccc-58d31c534044",
-  "generatedAt": "2026-12-01T09:45:40.332Z",
+  "sourceRevisionId": "620e2d3b-6aca-4c9f-918e-8b6ab1c195bf",
+  "generatedAt": "2027-01-01T09:24:56.042Z",
   "retiredClaimsInTable": [
     "C-002",
     "C-003",
