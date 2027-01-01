@@ -1,8 +1,8 @@
 {
   "$comment": "GENERATED FILE — do not edit by hand. Produced by scripts/claims/sync-proof-table.mjs from the ARY-23 §0 proof table (the single source of truth for product claims). To retire a claim: update the §0 row and its claims-guard entry in ARY-23, then run `npm run claims:sync`.",
   "source": "ARY-23 #document-positioning-deck §0",
-  "sourceRevisionId": "620e2d3b-6aca-4c9f-918e-8b6ab1c195bf",
-  "generatedAt": "2027-01-01T09:24:56.042Z",
+  "sourceRevisionId": "c40a3320-ae50-4126-a1d2-0a290eb438cd",
+  "generatedAt": "2027-01-01T09:32:57.420Z",
   "retiredClaimsInTable": [
     "C-002",
     "C-003",
@@ -71,7 +71,8 @@
         ],
         "mustStayGreen": [
           "each person's vault is isolated from other users — a private vault you control",
-          "Each person's vault is isolated from other users."
+          "Each person's vault is isolated from other users.",
+          "This is a private vault you control. Your assets, values, and files are isolated from other users' vaults."
         ]
       },
       "knownGap": "These patterns are English-only and DO NOT cover the other 15 locales. The same claim is live in Spanish as \"solo puedes ver y editar la tuya\" and in Japanese as \"表示や編集ができるのは、あなた自身の金庫だけです\", and no English regex reaches either. A keyword grep is worse than useless here — es (aislada), ja (分離), nl (geïsoleerd), pl (odizolowany) and tr (yalıtılmıştır) share no root with `isolat`, so a grep reports 15 false gaps or 15 false passes depending on which way you point it. Localised copy is verified today by parsing the field per locale by hand. The durable fix is a field-level check (protections[-1], trustBand.proof[3] and friends each have one approved value per locale) rather than more regexes; tracked on ARY-1377."
